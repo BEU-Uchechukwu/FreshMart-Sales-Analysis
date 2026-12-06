@@ -42,6 +42,7 @@ The analysis focused on:
 
 ## Project Dashboard
 The project includes an Excel dashboard with charts and interactive slicers for exploring sales performance.
+![FreshMart Sales Dashboard](FreshMart-Sales-DashBoard.png)
 
 ## Recommendations
 The analysis provides recommendations on product performance, sales improvement and business decision-making.
